@@ -1,0 +1,11 @@
+/* APP UTILITIES — Deep Royal Blue */
+.gradient-text {
+  background: linear-gradient(135deg, #93c5fd 0%, #60a5fa 50%, #3b82f6 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.glass { background: rgba(10,15,36,.82); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(59,130,246,.1); }
+.hover-lift { transition: transform var(--t), box-shadow var(--t); }
+.hover-lift:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.ai-badge { display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; background: rgba(59,130,246,.12); border: 1px solid rgba(59,130,246,.25); border-radius: var(--r-full); font-size: .66rem; font-weight: 800; color: #93c5fd; text-transform: uppercase; letter-spacing: .1em; }
+@keyframes pulse-dot { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(1.5)} }
+.pulse { animation: pulse-dot 2s ease-in-out infinite; }

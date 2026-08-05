@@ -1,0 +1,130 @@
+/* ScheduleView — updated to match dark design system */
+.schedule-view-container {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+}
+
+.schedule-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.schedule-header h2 {
+  color: var(--text-1);
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -.02em;
+}
+
+.schedule-stats {
+  display: flex;
+  gap: 16px;
+}
+
+.stat { font-size: .8rem; color: var(--text-3); }
+.stat strong { color: var(--text-2); }
+
+.empty-schedule {
+  text-align: center;
+  padding: 56px 20px;
+  color: var(--text-3);
+}
+.empty-icon { font-size: 3rem; margin-bottom: 16px; }
+.empty-schedule h3 { color: var(--text-2); margin-bottom: 8px; font-size: 1rem; }
+.empty-schedule p  { font-size: .875rem; }
+
+.schedule-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.day-group {
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+}
+
+.day-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.day-header h3 {
+  color: var(--text-1);
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.day-date { color: var(--text-3); font-size: .8rem; }
+.day-tasks { display: flex; flex-direction: column; gap: 10px; }
+
+.scheduled-task {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  border-left: 3px solid var(--accent);
+  transition: all var(--t);
+}
+.scheduled-task:hover {
+  border-color: var(--border-hover);
+  transform: translateX(4px);
+  box-shadow: var(--shadow-sm);
+}
+
+.task-time {
+  display: flex; flex-direction: column;
+  align-items: center; min-width: 56px;
+}
+.start-time { font-weight: 700; font-size: .9rem; color: var(--text-1); }
+.duration {
+  font-size: .7rem; color: var(--text-3);
+  background: var(--bg-card); padding: 2px 6px;
+  border-radius: var(--r-full); margin-top: 3px;
+  border: 1px solid var(--border);
+}
+
+.task-content { flex: 1; }
+.task-header-schedule { display: flex; align-items: center; gap: 7px; margin-bottom: 4px; }
+.priority-icon { font-size: .85rem; }
+.task-title-schedule { color: var(--text-1); font-size: .875rem; font-weight: 600; margin: 0; }
+.task-meta { font-size: .75rem; color: var(--text-3); }
+
+.deadline-info {
+  background: var(--warning-dim); color: var(--warning);
+  padding: 2px 8px; border-radius: var(--r-full);
+  font-size: .7rem; font-weight: 600;
+}
+
+.task-progress { width: 56px; }
+.progress-bar { width: 100%; height: 4px; background: var(--bg-card); border-radius: 2px; overflow: hidden; }
+.progress-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--violet)); transition: width .3s ease; }
+
+.schedule-footer {
+  margin-top: 24px; padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+.ai-info {
+  display: flex; align-items: center; gap: 14px; padding: 14px;
+  background: var(--accent-dim);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--r-md);
+}
+.ai-icon { font-size: 1.75rem; }
+.ai-text strong { color: var(--accent-hover); display: block; margin-bottom: 3px; font-size: .875rem; }
+.ai-text p { color: var(--text-3); font-size: .8rem; margin: 0; }

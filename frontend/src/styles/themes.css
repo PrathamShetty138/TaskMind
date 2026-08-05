@@ -1,0 +1,18 @@
+/* Deep Royal Blue theme */
+.theme-dark {
+  --bg-base:#020410; --bg-surface:#060a1c; --bg-card:#0a0f24;
+  --bg-card-hover:#0e1530; --bg-elevated:#121a3a; --bg-input:#060a1c;
+  --text-1:#e8eeff; --text-2:#5572a0; --text-3:#1c3060;
+  --border:rgba(59,130,246,.12); --border-strong:rgba(59,130,246,.25);
+  --border-accent:rgba(59,130,246,.45);
+}
+.theme-light {
+  --bg-base:#f0f4ff; --bg-surface:#ffffff; --bg-card:#ffffff;
+  --bg-card-hover:#e8f0fe; --bg-elevated:#dce8fd; --bg-input:#eef3ff;
+  --text-1:#0a1540; --text-2:#2c4a80; --text-3:#7a9cc8;
+  --border:rgba(59,130,246,.15); --border-strong:rgba(59,130,246,.3);
+  --shadow-card:0 0 0 1px rgba(59,130,246,.08),0 2px 16px rgba(0,0,0,.07);
+}
+body,.card,.navbar,.modal,.form-input,.form-select,.form-textarea,.btn,.stat-card,.nav-item {
+  transition:background-color .22s ease,color .22s ease,border-color .22s ease;
+}
